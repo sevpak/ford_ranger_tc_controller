@@ -1,5 +1,5 @@
 // #include <Arduino.h>
-
+//Authors, Ryan Tavares Sean Evpak
 /* START VARIABLE DECLARATIONS & INITIALIZATIONS */
 
 // speeds for motor
